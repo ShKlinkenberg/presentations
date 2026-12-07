@@ -1,0 +1,142 @@
+---
+title: "AI als hulpje bij het ontwikkelen van tentamenvragen"
+subtitle: "Workflows, mogelijkheden en beperkingen"
+author: "Dr. Sharon Klinkenberg"
+footer: ""
+date: "4 dec 2026"
+csl: ../apa.csl
+format:
+  revealjs:
+    theme: [default]
+    controls: true
+    transition: slide
+    background-transition: fade
+    preview-links: false
+    slide-number: true
+    link-external-newwindow: true
+---
+
+## Overzicht
+
+* **Voorwaarden**\
+  welke AI gebruik je?
+* **Vraagontwikkeling**\
+  casussen, data,\
+  criteria, antwoordmodel
+* **Beoordelen & verantwoorden**\
+  open vragen en scripties
+* **Bezwaarschriften**\
+  toetsing van eigen inschatting
+
+::: {.absolute top=50 left=500 width="40%" style="transform: perspective(850px) rotateY(-50deg);"}
+![Koffie](Koffie_tentamen.jpeg){style="border-radius: 10px;"}
+Een goed begin!
+:::
+
+# Voorwaarden {data-background-color="#bc0031" style="background-color: rgba(255, 255, 255, 0.4) !important; padding-left:30px; border-radius: 10px;"}
+
+::: {.notes}
+
+Vertrouwelijkheid en privacywetgeving zijn essentieel. Geen persoonsgegevens in publieke AI-tools.
+
+:::
+
+## Welke AI gebruik je?
+
+* Gebruik bij voorkeur **instellings-goedgekeurde AI**
+  * Veilig, conform AVG
+  * Voorbeelden: AZURE foundry (instellingsversie),\above
+    EduGenAI, Instellings licenties
+* Soms uitwijken naar andere tools
+  * Geen persoonsgegevens invullen
+  * Let op vertrouwelijke exameninhoud
+
+# Vraagontwikkeling {data-background-color="#bc0031" style="background-color: rgba(255, 255, 255, 0.4) !important; padding-left:30px; border-radius: 10px;"}
+
+::: {.notes}
+
+Dit is het deel waar AI het meeste tijdwinst oplevert. Demonstreer met concrete voorbeelden.
+
+:::
+
+## Maken van casussen
+
+* AI genereert realistische scenario's op basis van leerdoelen
+* Variaties op één casus: andere context, andere moeilijkheidsgraad
+* Kritisch beoordelen: Beschouw de AI content als een eerste draft
+
+## Code voor databestanden
+
+* Synthetische datasets laten genereren
+* R- of Python-code voor simulatie van data
+* Broncode beschikbaar hebben voor reproduceerbaarheid en aanpassing
+
+## Formuleren van beoordelingscriteria {.smaller}
+
+* Rubrics of criteria opstellen
+* AI stelt criteria voor, docent verfijnt
+* Antwoord model voor student inzage moment
+
+:::{.callout-note .fragment title="Example"}
+Question: Describe the difference between the p-value and alpha level in null hypothesis significance testing.
+
+Prompt: You are an expert statistician, and you are helping me draft the criteria for this exam question. Please provide a clear and concise explanation of the difference between the p-value and alpha level in null hypothesis significance testing, suitable for inclusion in an answer key. Graders need to be able to use this to determine student's proficiency in understanding the concepts. Use our bookchapter on hypothesis testing as a reference, and ensure that the explanation is accessible to students when they come in for the exam inspection.
+:::
+
+# Beoordelen & Verantwoorden {data-background-color="#bc0031" style="background-color: rgba(255, 255, 255, 0.4) !important; padding-left:30px; border-radius: 10px;"}
+
+::: {.notes}
+
+Hier is meer voorzichtigheid geboden. AI is geen beslisser, de docent blijft verantwoordelijk.
+
+:::
+
+## Open vragen in toetsapplicaties
+
+**Essay-vragen**
+
+* Korte antwoorden, uitleg, interpretatie van resultaten
+* AI kan helpen bij het opstellen van een **antwoordmodel**
+* Docent beoordeelt uiteindelijk, AI ondersteunt
+
+## Bachelor en master scripties
+
+* AI helpt bij het **formuleren van argumenten en problemen**
+  * Speech to text, samenvatten van docent feedback
+  * Argumenten formuleren, structuur aanbrengen
+* Beoordeling blijft bij de docent
+
+# Bezwaarschriften beoordelen {data-background-color="#bc0031" style="background-color: rgba(255, 255, 255, 0.4) !important; padding-left:30px; border-radius: 10px;"}
+
+::: {.notes}
+
+Een interessante toepassing: AI als spiegel voor je eigen redenering.
+
+:::
+
+## Klopt mijn inschatting?
+
+* Voer bezwaar, antwoordmodel en beoordeling in
+* Vraag AI: "Is het bezwaarschrift terecht of niet? Leg uit waarom."
+* AI als **kritische sparringpartner**
+* Eindverantwoordelijkheid bij de docent
+
+# Reflectie & Conclusie {data-background-color="#bc0031" style="background-color: rgba(255, 255, 255, 0.4) !important; padding-left:30px; border-radius: 10px;"}
+
+## Wat werkt goed?
+
+* Genereren van variaties en eerste versies
+* Opstellen van rubrics en antwoordmodellen
+* Synthetische data en code
+
+## Wat moet je niet doen?
+
+* Volledig autonome beoordeling van open antwoorden
+* Situaties met persoonsgegevens of vertrouwelijke inhoud
+
+## Pragmatisch inzetten
+
+* AI als assistent, niet als vervanger
+* Altijd kritisch controleren
+
+{{< include ../about.qmd >}}
