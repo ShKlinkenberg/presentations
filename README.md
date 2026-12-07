@@ -1,6 +1,7 @@
 # presentations
 This repository hosts my public presentations
 
+* [Communitydag Nakijken met AI](https://shklinkenberg.github.io/presentations/2026-12-04_Npuls_DTO_AI_supported_grading/AI_supported_grading_klinkenberg.html)
 * [ML26 Keynote](https://shklinkenberg.github.io/presentations/2026-06-17_18_ML26/ML26_keynote_klinkenberg.html)
 * [DLO vidoe in education](https://shklinkenberg.github.io/presentations/2025-11-27_DLO_video_education/DLO_video.html)
 * [Introduction to UvA AI Chatbot](https://shklinkenberg.github.io/presentations/2025-07-17_Introduction_UvA_AI_Chatbot_FMG/AI-Chat-intro-event.html)
